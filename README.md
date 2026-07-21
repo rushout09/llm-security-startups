@@ -17,4 +17,5 @@ An awesome and comprehensive list of LLM Securtiy Startups.
 | [Pillar Security](https://www.pillar.security/) | Pillar Security focuses on cybersecurity for machine learning infrastructures, helping organizations detect vulnerabilities and prevent data breaches in their AI pipelines. |
 | [Cranium AI](https://cranium.ai/)           | Cranium AI specializes in securing AI systems by providing tools to detect, analyze, and prevent adversarial attacks on machine learning models in various applications. |
 | [Protecto AI](https://www.protecto.ai/)     | Protecto AI enhances data privacy and security within AI systems, focusing on compliance and reducing data risks in AI workflows. They offer solutions to secure data throughout the machine learning lifecycle. |
+| [Trent AI](https://trent.ai) | Trent AI provides an agentic "AI Security Engineer" that analyzes code, infrastructure, and dependencies, prioritizes real risk over scanner noise, and ships fixes as reviewable pull requests for teams building with AI coding tools. |
 
