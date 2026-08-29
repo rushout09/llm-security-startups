@@ -18,3 +18,4 @@ An awesome and comprehensive list of LLM Securtiy Startups.
 | [Cranium AI](https://cranium.ai/)           | Cranium AI specializes in securing AI systems by providing tools to detect, analyze, and prevent adversarial attacks on machine learning models in various applications. |
 | [Protecto AI](https://www.protecto.ai/)     | Protecto AI enhances data privacy and security within AI systems, focusing on compliance and reducing data risks in AI workflows. They offer solutions to secure data throughout the machine learning lifecycle. |
 
+| [UndercoverAgent](https://undercoveragent.ai) | UndercoverAgent is a secret shopper for live AI agents. Operators buy a written weekly brief of findings from undercover tests: security, quality, and compliance highlights with transcript-backed recommendations. One live agent target. Not a certification. Weekly Brief Retainer is $500/week at https://undercoveragent.ai/weekly-brief. |
